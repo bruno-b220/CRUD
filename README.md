@@ -1,3 +1,3 @@
-> A simple Tasks manager CLI (CRUD) made with C++
+### A simple Tasks manager CLI (CRUD) made with C++
 
-### Wip
+> Wip
