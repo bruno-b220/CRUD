@@ -6,6 +6,7 @@ BUILD = build/
 EXEC = main
 
 all:
+	mkdir -p build
 	${CC} ${CFLAGS} ${SRC} -I ${HEADER} -o ${BUILD}${EXEC}
 
 run:
